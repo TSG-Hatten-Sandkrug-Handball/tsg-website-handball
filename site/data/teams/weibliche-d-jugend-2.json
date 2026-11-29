@@ -8,6 +8,18 @@
       "table": [
         {
           "rank": 1,
+          "team": "HSG Varel",
+          "games": 4,
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "goals": "132:107",
+          "goalDifference": "+25",
+          "points": "8:0",
+          "own": false
+        },
+        {
+          "rank": 2,
           "team": "SV Eintracht Wiefelstede",
           "games": 3,
           "wins": 3,
@@ -19,43 +31,43 @@
           "own": false
         },
         {
-          "rank": 2,
-          "team": "HG Jever/Schortens II",
-          "games": 3,
-          "wins": 3,
-          "draws": 0,
-          "losses": 0,
-          "goals": "103:54",
-          "goalDifference": "+49",
-          "points": "6:0",
-          "own": false
-        },
-        {
           "rank": 3,
-          "team": "HSG Varel",
-          "games": 3,
+          "team": "HG Jever/Schortens II",
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
-          "goals": "104:86",
-          "goalDifference": "+18",
-          "points": "6:0",
+          "losses": 1,
+          "goals": "124:82",
+          "goalDifference": "+42",
+          "points": "6:2",
           "own": false
         },
         {
           "rank": 4,
           "team": "TSV Ganderkesee",
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "draws": 0,
           "losses": 1,
-          "goals": "89:68",
-          "goalDifference": "+21",
-          "points": "4:2",
+          "goals": "114:74",
+          "goalDifference": "+40",
+          "points": "6:2",
           "own": false
         },
         {
           "rank": 5,
+          "team": "Harpstedter TB",
+          "games": 3,
+          "wins": 1,
+          "draws": 0,
+          "losses": 2,
+          "goals": "80:86",
+          "goalDifference": "-6",
+          "points": "2:4",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "SV Eintracht Wiefelstede II",
           "games": 4,
           "wins": 1,
@@ -67,39 +79,27 @@
           "own": false
         },
         {
-          "rank": 6,
-          "team": "Harpstedter TB",
-          "games": 2,
-          "wins": 0,
-          "draws": 0,
-          "losses": 2,
-          "goals": "53:67",
-          "goalDifference": "-14",
-          "points": "0:4",
-          "own": false
-        },
-        {
           "rank": 7,
           "team": "TSG Hatten-Sandkrug II",
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
-          "goals": "57:108",
-          "goalDifference": "-51",
-          "points": "0:6",
+          "losses": 4,
+          "goals": "76:135",
+          "goalDifference": "-59",
+          "points": "0:8",
           "own": true
         },
         {
           "rank": 8,
           "team": "HSG Altes Amt Friesoythe II",
-          "games": 3,
+          "games": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 3,
-          "goals": "50:104",
-          "goalDifference": "-54",
-          "points": "0:6",
+          "losses": 4,
+          "goals": "56:129",
+          "goalDifference": "-73",
+          "points": "0:8",
           "own": false
         }
       ]
@@ -256,7 +256,7 @@
       "venue": "Harpstedt, SZ",
       "home": "Harpstedter TB",
       "away": "TSG Hatten-Sandkrug II",
-      "score": null,
+      "score": "27:19",
       "league": "Regionsklasse weiblich Jugend D HR West A",
       "isHome": false
     },
@@ -371,5 +371,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-27T13:28:24.142Z"
+  "updatedAt": "2026-11-29T01:44:36.923Z"
 }

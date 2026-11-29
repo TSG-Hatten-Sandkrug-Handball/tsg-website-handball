@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "SG Achim/Baden",
-          "games": 10,
-          "wins": 10,
+          "games": 11,
+          "wins": 11,
           "draws": 0,
           "losses": 0,
-          "goals": "334:259",
-          "goalDifference": "+75",
-          "points": "20:0",
+          "goals": "364:288",
+          "goalDifference": "+76",
+          "points": "22:0",
           "own": false
         },
         {
@@ -32,18 +32,6 @@
         },
         {
           "rank": 3,
-          "team": "TV Dinklage",
-          "games": 10,
-          "wins": 8,
-          "draws": 0,
-          "losses": 2,
-          "goals": "351:320",
-          "goalDifference": "+31",
-          "points": "16:4",
-          "own": false
-        },
-        {
-          "rank": 4,
           "team": "TV Neerstedt",
           "games": 11,
           "wins": 8,
@@ -55,7 +43,31 @@
           "own": false
         },
         {
+          "rank": 4,
+          "team": "TV Dinklage",
+          "games": 11,
+          "wins": 8,
+          "draws": 0,
+          "losses": 3,
+          "goals": "389:361",
+          "goalDifference": "+28",
+          "points": "16:6",
+          "own": false
+        },
+        {
           "rank": 5,
+          "team": "TuS Rotenburg",
+          "games": 12,
+          "wins": 8,
+          "draws": 0,
+          "losses": 4,
+          "goals": "345:346",
+          "goalDifference": "-1",
+          "points": "16:8",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "SG Bremen-Ost",
           "games": 11,
           "wins": 7,
@@ -64,18 +76,6 @@
           "goals": "377:332",
           "goalDifference": "+45",
           "points": "15:7",
-          "own": false
-        },
-        {
-          "rank": 6,
-          "team": "TuS Rotenburg",
-          "games": 11,
-          "wins": 7,
-          "draws": 0,
-          "losses": 4,
-          "goals": "314:316",
-          "goalDifference": "-2",
-          "points": "14:8",
           "own": false
         },
         {
@@ -92,26 +92,26 @@
         },
         {
           "rank": 8,
-          "team": "TV Oyten",
-          "games": 10,
-          "wins": 4,
+          "team": "TV Schiffdorf",
+          "games": 11,
+          "wins": 5,
           "draws": 1,
           "losses": 5,
-          "goals": "297:292",
-          "goalDifference": "+5",
-          "points": "9:11",
+          "goals": "344:358",
+          "goalDifference": "-14",
+          "points": "11:11",
           "own": false
         },
         {
           "rank": 9,
-          "team": "TV Schiffdorf",
-          "games": 10,
+          "team": "TV Oyten",
+          "games": 11,
           "wins": 4,
           "draws": 1,
-          "losses": 5,
-          "goals": "303:320",
-          "goalDifference": "-17",
-          "points": "9:11",
+          "losses": 6,
+          "goals": "326:322",
+          "goalDifference": "+4",
+          "points": "9:13",
           "own": false
         },
         {
@@ -129,13 +129,13 @@
         {
           "rank": 11,
           "team": "HSG Delmenhorst",
-          "games": 11,
+          "games": 12,
           "wins": 2,
           "draws": 1,
-          "losses": 8,
-          "goals": "310:358",
-          "goalDifference": "-48",
-          "points": "5:17",
+          "losses": 9,
+          "goals": "340:389",
+          "goalDifference": "-49",
+          "points": "5:19",
           "own": false
         },
         {
@@ -480,5 +480,5 @@
     "VfL Fredenbeck II": "assets/img/crests/32448.png",
     "Wilhelmshavener HV II": "assets/img/crests/32625.png"
   },
-  "updatedAt": "2026-11-23T01:14:07.725Z"
+  "updatedAt": "2026-11-29T01:44:23.079Z"
 }

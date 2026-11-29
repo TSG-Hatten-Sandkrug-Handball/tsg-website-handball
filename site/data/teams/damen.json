@@ -186,6 +186,17 @@
       "isHome": false
     },
     {
+      "number": "Oldenburger TB",
+      "start": "2026-11-24T00:00:00+01:00",
+      "timeKnown": false,
+      "venue": null,
+      "home": "TSG Hatten-Sandkrug",
+      "away": "0:0",
+      "score": null,
+      "league": "Regionsliga Frauen West",
+      "isHome": true
+    },
+    {
       "number": "22189",
       "start": "2026-12-05T17:00:00+01:00",
       "timeKnown": true,
@@ -296,5 +307,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-27T13:28:13.784Z"
+  "updatedAt": "2026-11-29T01:44:25.188Z"
 }

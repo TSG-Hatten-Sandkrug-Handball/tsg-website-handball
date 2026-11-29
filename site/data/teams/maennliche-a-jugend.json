@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TS Hoykenkamp",
-          "games": 8,
-          "wins": 6,
+          "games": 9,
+          "wins": 7,
           "draws": 0,
           "losses": 2,
-          "goals": "289:247",
-          "goalDifference": "+42",
-          "points": "12:4",
+          "goals": "337:285",
+          "goalDifference": "+52",
+          "points": "14:4",
           "own": false
         },
         {
@@ -44,39 +44,39 @@
         },
         {
           "rank": 4,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 5,
-          "wins": 3,
+          "team": "TuS Komet Arsten",
+          "games": 7,
+          "wins": 4,
           "draws": 0,
-          "losses": 2,
-          "goals": "188:187",
-          "goalDifference": "+1",
-          "points": "6:4",
-          "own": true
+          "losses": 3,
+          "goals": "214:198",
+          "goalDifference": "+16",
+          "points": "8:6",
+          "own": false
         },
         {
           "rank": 5,
-          "team": "TuS Komet Arsten",
-          "games": 6,
-          "wins": 3,
+          "team": "HG Jever/Schortens",
+          "games": 7,
+          "wins": 4,
           "draws": 0,
           "losses": 3,
-          "goals": "181:178",
-          "goalDifference": "+3",
-          "points": "6:6",
+          "goals": "227:234",
+          "goalDifference": "-7",
+          "points": "8:6",
           "own": false
         },
         {
           "rank": 6,
-          "team": "HG Jever/Schortens",
+          "team": "TSG Hatten-Sandkrug",
           "games": 6,
           "wins": 3,
           "draws": 0,
           "losses": 3,
-          "goals": "185:203",
-          "goalDifference": "-18",
+          "goals": "219:229",
+          "goalDifference": "-10",
           "points": "6:6",
-          "own": false
+          "own": true
         },
         {
           "rank": 7,
@@ -93,25 +93,25 @@
         {
           "rank": 8,
           "team": "Hagener SV",
-          "games": 7,
+          "games": 8,
           "wins": 3,
           "draws": 0,
-          "losses": 4,
-          "goals": "272:258",
-          "goalDifference": "+14",
-          "points": "6:8",
+          "losses": 5,
+          "goals": "292:291",
+          "goalDifference": "+1",
+          "points": "6:10",
           "own": false
         },
         {
           "rank": 9,
           "team": "JSG Weser II",
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
-          "goals": "217:239",
-          "goalDifference": "-22",
-          "points": "4:8",
+          "losses": 5,
+          "goals": "255:287",
+          "goalDifference": "-32",
+          "points": "4:10",
           "own": false
         },
         {
@@ -228,7 +228,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "HG Jever/Schortens",
-      "score": null,
+      "score": "31:42",
       "league": "Landesliga männliche Jugend A",
       "isHome": true
     },
@@ -365,5 +365,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-23T01:14:12.673Z"
+  "updatedAt": "2026-11-29T01:44:26.492Z"
 }

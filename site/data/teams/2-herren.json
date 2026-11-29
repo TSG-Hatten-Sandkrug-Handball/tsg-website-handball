@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TV Neerstedt II",
-          "games": 6,
-          "wins": 6,
+          "games": 7,
+          "wins": 7,
           "draws": 0,
           "losses": 0,
-          "goals": "181:143",
-          "goalDifference": "+38",
-          "points": "12:0",
+          "goals": "210:170",
+          "goalDifference": "+40",
+          "points": "14:0",
           "own": false
         },
         {
@@ -56,6 +56,18 @@
         },
         {
           "rank": 5,
+          "team": "TSG Hatten-Sandkrug II",
+          "games": 7,
+          "wins": 4,
+          "draws": 0,
+          "losses": 3,
+          "goals": "179:207",
+          "goalDifference": "-28",
+          "points": "8:6",
+          "own": true
+        },
+        {
+          "rank": 6,
           "team": "HG Jever/Schortens II",
           "games": 6,
           "wins": 3,
@@ -65,18 +77,6 @@
           "goalDifference": "+1",
           "points": "6:6",
           "own": false
-        },
-        {
-          "rank": 6,
-          "team": "TSG Hatten-Sandkrug II",
-          "games": 6,
-          "wins": 3,
-          "draws": 0,
-          "losses": 3,
-          "goals": "152:181",
-          "goalDifference": "-29",
-          "points": "6:6",
-          "own": true
         },
         {
           "rank": 7,
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "VfL Oldenburg",
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
-          "goals": "152:173",
-          "goalDifference": "-21",
-          "points": "4:8",
+          "losses": 5,
+          "goals": "179:202",
+          "goalDifference": "-23",
+          "points": "4:10",
           "own": false
         },
         {
@@ -117,13 +117,13 @@
         {
           "rank": 10,
           "team": "HSG Altes Amt Friesoythe",
-          "games": 7,
+          "games": 8,
           "wins": 1,
           "draws": 0,
-          "losses": 6,
-          "goals": "188:237",
-          "goalDifference": "-49",
-          "points": "2:12",
+          "losses": 7,
+          "goals": "214:264",
+          "goalDifference": "-50",
+          "points": "2:14",
           "own": false
         },
         {
@@ -215,7 +215,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug II",
       "away": "HSG Altes Amt Friesoythe",
-      "score": null,
+      "score": "27:26",
       "league": "Regionsoberliga Männer West",
       "isHome": true
     },
@@ -341,5 +341,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-11-22T00:46:00.052Z"
+  "updatedAt": "2026-11-29T01:44:24.286Z"
 }

@@ -80,26 +80,26 @@
         },
         {
           "rank": 7,
-          "team": "HSG Delmenhorst",
-          "games": 7,
+          "team": "JSG Hasbruch",
+          "games": 8,
           "wins": 2,
           "draws": 0,
-          "losses": 5,
-          "goals": "115:208",
-          "goalDifference": "-93",
-          "points": "4:10",
+          "losses": 6,
+          "goals": "166:199",
+          "goalDifference": "-33",
+          "points": "4:12",
           "own": false
         },
         {
           "rank": 8,
-          "team": "JSG Hasbruch",
-          "games": 7,
-          "wins": 1,
+          "team": "HSG Delmenhorst",
+          "games": 8,
+          "wins": 2,
           "draws": 0,
           "losses": 6,
-          "goals": "130:181",
-          "goalDifference": "-51",
-          "points": "2:12",
+          "goals": "133:244",
+          "goalDifference": "-111",
+          "points": "4:12",
           "own": false
         },
         {
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-11-23T01:14:23.447Z"
+  "updatedAt": "2026-11-29T01:44:34.000Z"
 }
