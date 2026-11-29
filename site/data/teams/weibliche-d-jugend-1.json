@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "JSG Wilhelmshaven II",
-          "games": 3,
-          "wins": 3,
+          "games": 4,
+          "wins": 4,
           "draws": 0,
           "losses": 0,
-          "goals": "111:73",
-          "goalDifference": "+38",
-          "points": "6:0",
+          "goals": "146:93",
+          "goalDifference": "+53",
+          "points": "8:0",
           "own": false
         },
         {
@@ -33,29 +33,17 @@
         {
           "rank": 3,
           "team": "TuS Augustfehn",
-          "games": 3,
+          "games": 4,
           "wins": 2,
           "draws": 0,
-          "losses": 1,
-          "goals": "76:62",
-          "goalDifference": "+14",
-          "points": "4:2",
+          "losses": 2,
+          "goals": "102:96",
+          "goalDifference": "+6",
+          "points": "4:4",
           "own": false
         },
         {
           "rank": 4,
-          "team": "TvdH Oldenburg",
-          "games": 2,
-          "wins": 1,
-          "draws": 0,
-          "losses": 1,
-          "goals": "54:45",
-          "goalDifference": "+9",
-          "points": "2:2",
-          "own": false
-        },
-        {
-          "rank": 5,
           "team": "TSG Hatten-Sandkrug",
           "games": 2,
           "wins": 1,
@@ -67,7 +55,7 @@
           "own": true
         },
         {
-          "rank": 6,
+          "rank": 5,
           "team": "TV Neerstedt",
           "games": 2,
           "wins": 1,
@@ -79,15 +67,27 @@
           "own": false
         },
         {
-          "rank": 7,
-          "team": "VfL Edewecht",
-          "games": 2,
-          "wins": 0,
+          "rank": 6,
+          "team": "TvdH Oldenburg",
+          "games": 3,
+          "wins": 1,
           "draws": 0,
           "losses": 2,
-          "goals": "52:83",
-          "goalDifference": "-31",
-          "points": "0:4",
+          "goals": "74:80",
+          "goalDifference": "-6",
+          "points": "2:4",
+          "own": false
+        },
+        {
+          "rank": 7,
+          "team": "VfL Edewecht",
+          "games": 3,
+          "wins": 1,
+          "draws": 0,
+          "losses": 2,
+          "goals": "86:109",
+          "goalDifference": "-23",
+          "points": "2:4",
           "own": false
         },
         {
@@ -268,7 +268,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "TV Neerstedt",
-      "score": null,
+      "score": "0:0",
       "league": "Regionsliga weibl. Jugend D HR West",
       "isHome": true
     },
@@ -394,5 +394,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-23T01:14:25.584Z"
+  "updatedAt": "2026-11-29T12:56:17.760Z"
 }

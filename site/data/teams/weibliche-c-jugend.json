@@ -32,6 +32,18 @@
         },
         {
           "rank": 3,
+          "team": "TS Woltmershausen",
+          "games": 8,
+          "wins": 6,
+          "draws": 0,
+          "losses": 2,
+          "goals": "240:176",
+          "goalDifference": "+64",
+          "points": "12:4",
+          "own": false
+        },
+        {
+          "rank": 4,
           "team": "TSV Ganderkesee",
           "games": 7,
           "wins": 5,
@@ -39,18 +51,6 @@
           "losses": 2,
           "goals": "201:152",
           "goalDifference": "+49",
-          "points": "10:4",
-          "own": false
-        },
-        {
-          "rank": 4,
-          "team": "TS Woltmershausen",
-          "games": 7,
-          "wins": 5,
-          "draws": 0,
-          "losses": 2,
-          "goals": "207:163",
-          "goalDifference": "+44",
           "points": "10:4",
           "own": false
         },
@@ -104,18 +104,6 @@
         },
         {
           "rank": 9,
-          "team": "BTB Oldenburg",
-          "games": 7,
-          "wins": 1,
-          "draws": 0,
-          "losses": 6,
-          "goals": "94:197",
-          "goalDifference": "-103",
-          "points": "2:12",
-          "own": false
-        },
-        {
-          "rank": 10,
           "team": "TuS Komet Arsten",
           "games": 7,
           "wins": 1,
@@ -124,6 +112,18 @@
           "goals": "107:214",
           "goalDifference": "-107",
           "points": "2:12",
+          "own": false
+        },
+        {
+          "rank": 10,
+          "team": "BTB Oldenburg",
+          "games": 8,
+          "wins": 1,
+          "draws": 0,
+          "losses": 7,
+          "goals": "107:230",
+          "goalDifference": "-123",
+          "points": "2:14",
           "own": false
         }
       ]
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-11-29T01:44:34.000Z"
+  "updatedAt": "2026-11-29T12:56:16.321Z"
 }

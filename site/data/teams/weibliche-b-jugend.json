@@ -20,18 +20,6 @@
         },
         {
           "rank": 2,
-          "team": "VfL Oldenburg III",
-          "games": 7,
-          "wins": 5,
-          "draws": 0,
-          "losses": 2,
-          "goals": "176:150",
-          "goalDifference": "+26",
-          "points": "10:4",
-          "own": false
-        },
-        {
-          "rank": 3,
           "team": "SG Findorff",
           "games": 7,
           "wins": 5,
@@ -43,7 +31,31 @@
           "own": false
         },
         {
+          "rank": 3,
+          "team": "VfL Oldenburg III",
+          "games": 8,
+          "wins": 5,
+          "draws": 0,
+          "losses": 3,
+          "goals": "195:178",
+          "goalDifference": "+17",
+          "points": "10:6",
+          "own": false
+        },
+        {
           "rank": 4,
+          "team": "HSG Varel II",
+          "games": 8,
+          "wins": 4,
+          "draws": 1,
+          "losses": 3,
+          "goals": "217:194",
+          "goalDifference": "+23",
+          "points": "9:7",
+          "own": false
+        },
+        {
+          "rank": 5,
           "team": "HSG Unterweser",
           "games": 6,
           "wins": 4,
@@ -52,18 +64,6 @@
           "goals": "134:127",
           "goalDifference": "+7",
           "points": "8:4",
-          "own": false
-        },
-        {
-          "rank": 5,
-          "team": "HSG Varel II",
-          "games": 7,
-          "wins": 3,
-          "draws": 1,
-          "losses": 3,
-          "goals": "189:175",
-          "goalDifference": "+14",
-          "points": "7:7",
           "own": false
         },
         {
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-29T01:44:32.691Z"
+  "updatedAt": "2026-11-29T12:56:15.122Z"
 }
