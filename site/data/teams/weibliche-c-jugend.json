@@ -8,6 +8,18 @@
       "table": [
         {
           "rank": 1,
+          "team": "TV Neerstedt",
+          "games": 9,
+          "wins": 7,
+          "draws": 0,
+          "losses": 2,
+          "goals": "234:167",
+          "goalDifference": "+67",
+          "points": "14:4",
+          "own": false
+        },
+        {
+          "rank": 2,
           "team": "TvdH Oldenburg",
           "games": 7,
           "wins": 6,
@@ -16,18 +28,6 @@
           "goals": "222:158",
           "goalDifference": "+64",
           "points": "12:2",
-          "own": false
-        },
-        {
-          "rank": 2,
-          "team": "TV Neerstedt",
-          "games": 8,
-          "wins": 6,
-          "draws": 0,
-          "losses": 2,
-          "goals": "213:147",
-          "goalDifference": "+66",
-          "points": "12:4",
           "own": false
         },
         {
@@ -44,18 +44,6 @@
         },
         {
           "rank": 4,
-          "team": "TSV Ganderkesee",
-          "games": 7,
-          "wins": 5,
-          "draws": 0,
-          "losses": 2,
-          "goals": "201:152",
-          "goalDifference": "+49",
-          "points": "10:4",
-          "own": false
-        },
-        {
-          "rank": 5,
           "team": "TSG Hatten-Sandkrug",
           "games": 8,
           "wins": 5,
@@ -67,15 +55,27 @@
           "own": true
         },
         {
-          "rank": 6,
+          "rank": 5,
           "team": "HSG PHOENIX",
-          "games": 7,
-          "wins": 4,
+          "games": 8,
+          "wins": 5,
           "draws": 0,
           "losses": 3,
-          "goals": "206:153",
-          "goalDifference": "+53",
-          "points": "8:6",
+          "goals": "243:179",
+          "goalDifference": "+64",
+          "points": "10:6",
+          "own": false
+        },
+        {
+          "rank": 6,
+          "team": "TSV Ganderkesee",
+          "games": 8,
+          "wins": 5,
+          "draws": 0,
+          "losses": 3,
+          "goals": "221:173",
+          "goalDifference": "+48",
+          "points": "10:6",
           "own": false
         },
         {
@@ -105,13 +105,13 @@
         {
           "rank": 9,
           "team": "TuS Komet Arsten",
-          "games": 7,
+          "games": 8,
           "wins": 1,
           "draws": 0,
-          "losses": 6,
-          "goals": "107:214",
-          "goalDifference": "-107",
-          "points": "2:12",
+          "losses": 7,
+          "goals": "133:251",
+          "goalDifference": "-118",
+          "points": "2:14",
           "own": false
         },
         {
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-11-29T12:56:16.321Z"
+  "updatedAt": "2026-11-30T02:18:38.268Z"
 }

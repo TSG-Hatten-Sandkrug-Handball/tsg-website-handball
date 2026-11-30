@@ -56,6 +56,18 @@
         },
         {
           "rank": 5,
+          "team": "SFN Vechta",
+          "games": 5,
+          "wins": 3,
+          "draws": 0,
+          "losses": 2,
+          "goals": "167:134",
+          "goalDifference": "+33",
+          "points": "6:4",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "SV Rot-Weiß Damme",
           "games": 6,
           "wins": 3,
@@ -64,18 +76,6 @@
           "goals": "219:196",
           "goalDifference": "+23",
           "points": "6:6",
-          "own": false
-        },
-        {
-          "rank": 6,
-          "team": "SFN Vechta",
-          "games": 4,
-          "wins": 2,
-          "draws": 0,
-          "losses": 2,
-          "goals": "135:106",
-          "goalDifference": "+29",
-          "points": "4:4",
           "own": false
         },
         {
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "TV Georgsmarienhütte",
-          "games": 6,
+          "games": 7,
           "wins": 1,
           "draws": 0,
-          "losses": 5,
-          "goals": "182:205",
-          "goalDifference": "-23",
-          "points": "2:10",
+          "losses": 6,
+          "goals": "210:237",
+          "goalDifference": "-27",
+          "points": "2:12",
           "own": false
         },
         {
@@ -329,5 +329,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-29T01:44:28.717Z"
+  "updatedAt": "2026-11-30T02:18:32.165Z"
 }
