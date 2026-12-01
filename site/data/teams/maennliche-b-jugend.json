@@ -32,6 +32,18 @@
         },
         {
           "rank": 3,
+          "team": "TSG Hatten-Sandkrug",
+          "games": 7,
+          "wins": 4,
+          "draws": 1,
+          "losses": 2,
+          "goals": "229:214",
+          "goalDifference": "+15",
+          "points": "9:5",
+          "own": true
+        },
+        {
+          "rank": 4,
           "team": "SG Aurich-Marienhafe",
           "games": 5,
           "wins": 3,
@@ -41,18 +53,6 @@
           "goalDifference": "+12",
           "points": "7:3",
           "own": false
-        },
-        {
-          "rank": 4,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 6,
-          "wins": 3,
-          "draws": 1,
-          "losses": 2,
-          "goals": "198:189",
-          "goalDifference": "+9",
-          "points": "7:5",
-          "own": true
         },
         {
           "rank": 5,
@@ -117,13 +117,13 @@
         {
           "rank": 10,
           "team": "JSG Wilhelmshaven",
-          "games": 6,
+          "games": 7,
           "wins": 1,
           "draws": 0,
-          "losses": 5,
-          "goals": "147:181",
-          "goalDifference": "-34",
-          "points": "2:10",
+          "losses": 6,
+          "goals": "172:212",
+          "goalDifference": "-40",
+          "points": "2:12",
           "own": false
         }
       ]
@@ -203,7 +203,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "JSG Wilhelmshaven",
-      "score": null,
+      "score": "31:25",
       "league": "Oberliga männliche Jugend B Staffel West",
       "isHome": true
     },
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-11-30T02:18:30.876Z"
+  "updatedAt": "2026-12-01T22:14:04.988Z"
 }
