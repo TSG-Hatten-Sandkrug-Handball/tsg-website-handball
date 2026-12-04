@@ -56,18 +56,30 @@
         },
         {
           "rank": 5,
-          "team": "HSG Unterweser",
+          "team": "TSG Hatten-Sandkrug",
           "games": 7,
           "wins": 4,
           "draws": 0,
           "losses": 3,
-          "goals": "154:151",
-          "goalDifference": "+3",
+          "goals": "97:71",
+          "goalDifference": "+26",
           "points": "8:6",
-          "own": false
+          "own": true
         },
         {
           "rank": 6,
+          "team": "HSG Unterweser",
+          "games": 8,
+          "wins": 4,
+          "draws": 0,
+          "losses": 4,
+          "goals": "154:151",
+          "goalDifference": "+3",
+          "points": "8:8",
+          "own": false
+        },
+        {
+          "rank": 7,
           "team": "JSG Hasbruch",
           "games": 8,
           "wins": 3,
@@ -77,18 +89,6 @@
           "goalDifference": "-4",
           "points": "7:9",
           "own": false
-        },
-        {
-          "rank": 7,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 6,
-          "wins": 3,
-          "draws": 0,
-          "losses": 3,
-          "goals": "97:71",
-          "goalDifference": "+26",
-          "points": "6:6",
-          "own": true
         },
         {
           "rank": 8,
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-30T02:18:36.953Z"
+  "updatedAt": "2026-12-04T04:57:43.644Z"
 }

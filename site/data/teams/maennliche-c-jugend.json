@@ -80,7 +80,7 @@
         },
         {
           "rank": 7,
-          "team": "SG Aurich-Marienhafe",
+          "team": "SG OHV Aurich - TuRa Marienhafe",
           "games": 6,
           "wins": 2,
           "draws": 0,
@@ -136,7 +136,7 @@
       "timeKnown": true,
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
-      "away": "SG Aurich-Marienhafe",
+      "away": "SG OHV Aurich - TuRa Marienhafe",
       "score": "32:21",
       "league": "Oberliga männliche Jugend C Staffel West",
       "isHome": true
@@ -234,7 +234,7 @@
       "start": "2027-01-30T16:00:00+01:00",
       "timeKnown": true,
       "venue": "Aurich-Mitte, SH",
-      "home": "SG Aurich-Marienhafe",
+      "home": "SG OHV Aurich - TuRa Marienhafe",
       "away": "TSG Hatten-Sandkrug",
       "score": null,
       "league": "Oberliga männliche Jugend C Staffel West",
@@ -329,5 +329,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-30T02:18:32.165Z"
+  "updatedAt": "2026-12-04T04:57:40.213Z"
 }
