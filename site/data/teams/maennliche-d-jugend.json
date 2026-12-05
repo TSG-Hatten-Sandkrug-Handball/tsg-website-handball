@@ -45,13 +45,13 @@
         {
           "rank": 4,
           "team": "HSG Varel II",
-          "games": 3,
+          "games": 4,
           "wins": 2,
           "draws": 0,
-          "losses": 1,
-          "goals": "70:65",
-          "goalDifference": "+5",
-          "points": "4:2",
+          "losses": 2,
+          "goals": "87:87",
+          "goalDifference": "0",
+          "points": "4:4",
           "own": false
         },
         {
@@ -68,6 +68,18 @@
         },
         {
           "rank": 6,
+          "team": "SV Eintracht Wiefelstede",
+          "games": 3,
+          "wins": 1,
+          "draws": 0,
+          "losses": 2,
+          "goals": "67:82",
+          "goalDifference": "-15",
+          "points": "2:4",
+          "own": false
+        },
+        {
+          "rank": 7,
           "team": "JSG Wilhelmshaven",
           "games": 4,
           "wins": 1,
@@ -79,7 +91,7 @@
           "own": false
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Harpstedter TB",
           "games": 4,
           "wins": 1,
@@ -88,18 +100,6 @@
           "goals": "95:124",
           "goalDifference": "-29",
           "points": "2:6",
-          "own": false
-        },
-        {
-          "rank": 8,
-          "team": "SV Eintracht Wiefelstede",
-          "games": 2,
-          "wins": 0,
-          "draws": 0,
-          "losses": 2,
-          "goals": "45:65",
-          "goalDifference": "-20",
-          "points": "0:4",
           "own": false
         }
       ]
@@ -394,5 +394,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-30T02:18:33.755Z"
+  "updatedAt": "2026-12-05T12:55:21.732Z"
 }

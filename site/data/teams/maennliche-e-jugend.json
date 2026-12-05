@@ -262,7 +262,7 @@
     },
     {
       "number": "30557",
-      "start": "2026-12-13T10:35:00+01:00",
+      "start": "2026-12-13T12:10:00+01:00",
       "timeKnown": true,
       "venue": "Sportbetonte Oberschule an der Ronzelenstr. Halle 1",
       "home": "HC Bremen II",
@@ -371,5 +371,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-29T12:56:13.799Z"
+  "updatedAt": "2026-12-05T12:55:23.139Z"
 }

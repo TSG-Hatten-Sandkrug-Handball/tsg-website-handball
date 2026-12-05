@@ -8,6 +8,18 @@
       "table": [
         {
           "rank": 1,
+          "team": "TvdH Oldenburg",
+          "games": 8,
+          "wins": 7,
+          "draws": 0,
+          "losses": 1,
+          "goals": "256:174",
+          "goalDifference": "+82",
+          "points": "14:2",
+          "own": false
+        },
+        {
+          "rank": 2,
           "team": "TV Neerstedt",
           "games": 9,
           "wins": 7,
@@ -16,18 +28,6 @@
           "goals": "234:167",
           "goalDifference": "+67",
           "points": "14:4",
-          "own": false
-        },
-        {
-          "rank": 2,
-          "team": "TvdH Oldenburg",
-          "games": 7,
-          "wins": 6,
-          "draws": 0,
-          "losses": 1,
-          "goals": "222:158",
-          "goalDifference": "+64",
-          "points": "12:2",
           "own": false
         },
         {
@@ -104,18 +104,6 @@
         },
         {
           "rank": 9,
-          "team": "TuS Komet Arsten",
-          "games": 8,
-          "wins": 1,
-          "draws": 0,
-          "losses": 7,
-          "goals": "133:251",
-          "goalDifference": "-118",
-          "points": "2:14",
-          "own": false
-        },
-        {
-          "rank": 10,
           "team": "BTB Oldenburg",
           "games": 8,
           "wins": 1,
@@ -124,6 +112,18 @@
           "goals": "107:230",
           "goalDifference": "-123",
           "points": "2:14",
+          "own": false
+        },
+        {
+          "rank": 10,
+          "team": "TuS Komet Arsten",
+          "games": 9,
+          "wins": 1,
+          "draws": 0,
+          "losses": 8,
+          "goals": "149:285",
+          "goalDifference": "-136",
+          "points": "2:16",
           "own": false
         }
       ]
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-11-30T02:18:38.268Z"
+  "updatedAt": "2026-12-05T12:55:25.545Z"
 }

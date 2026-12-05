@@ -21,13 +21,13 @@
         {
           "rank": 2,
           "team": "SG Findorff",
-          "games": 7,
-          "wins": 5,
+          "games": 8,
+          "wins": 6,
           "draws": 0,
           "losses": 2,
-          "goals": "142:138",
-          "goalDifference": "+4",
-          "points": "10:4",
+          "goals": "169:163",
+          "goalDifference": "+6",
+          "points": "12:4",
           "own": false
         },
         {
@@ -105,13 +105,13 @@
         {
           "rank": 9,
           "team": "TvdH Oldenburg",
-          "games": 7,
+          "games": 8,
           "wins": 2,
           "draws": 0,
-          "losses": 5,
-          "goals": "142:158",
-          "goalDifference": "-16",
-          "points": "4:10",
+          "losses": 6,
+          "goals": "167:185",
+          "goalDifference": "-18",
+          "points": "4:12",
           "own": false
         },
         {
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-04T04:57:43.644Z"
+  "updatedAt": "2026-12-05T12:55:24.364Z"
 }
