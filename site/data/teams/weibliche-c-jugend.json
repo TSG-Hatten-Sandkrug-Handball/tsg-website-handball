@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TvdH Oldenburg",
-          "games": 8,
-          "wins": 7,
+          "games": 9,
+          "wins": 8,
           "draws": 0,
           "losses": 1,
-          "goals": "256:174",
-          "goalDifference": "+82",
-          "points": "14:2",
+          "goals": "292:191",
+          "goalDifference": "+101",
+          "points": "16:2",
           "own": false
         },
         {
@@ -32,18 +32,6 @@
         },
         {
           "rank": 3,
-          "team": "TS Woltmershausen",
-          "games": 8,
-          "wins": 6,
-          "draws": 0,
-          "losses": 2,
-          "goals": "240:176",
-          "goalDifference": "+64",
-          "points": "12:4",
-          "own": false
-        },
-        {
-          "rank": 4,
           "team": "TSG Hatten-Sandkrug",
           "games": 9,
           "wins": 6,
@@ -55,39 +43,51 @@
           "own": true
         },
         {
-          "rank": 5,
+          "rank": 4,
           "team": "HSG PHOENIX",
-          "games": 8,
-          "wins": 5,
+          "games": 9,
+          "wins": 6,
           "draws": 0,
           "losses": 3,
-          "goals": "243:179",
-          "goalDifference": "+64",
-          "points": "10:6",
+          "goals": "280:205",
+          "goalDifference": "+75",
+          "points": "12:6",
+          "own": false
+        },
+        {
+          "rank": 5,
+          "team": "TSV Ganderkesee",
+          "games": 9,
+          "wins": 6,
+          "draws": 0,
+          "losses": 3,
+          "goals": "255:183",
+          "goalDifference": "+72",
+          "points": "12:6",
           "own": false
         },
         {
           "rank": 6,
-          "team": "TSV Ganderkesee",
-          "games": 8,
-          "wins": 5,
+          "team": "TS Woltmershausen",
+          "games": 9,
+          "wins": 6,
           "draws": 0,
           "losses": 3,
-          "goals": "221:173",
-          "goalDifference": "+48",
-          "points": "10:6",
+          "goals": "266:213",
+          "goalDifference": "+53",
+          "points": "12:6",
           "own": false
         },
         {
           "rank": 7,
           "team": "JSG Hasbruch",
-          "games": 8,
+          "games": 9,
           "wins": 2,
           "draws": 0,
-          "losses": 6,
-          "goals": "166:199",
-          "goalDifference": "-33",
-          "points": "4:12",
+          "losses": 7,
+          "goals": "183:235",
+          "goalDifference": "-52",
+          "points": "4:14",
           "own": false
         },
         {
@@ -104,18 +104,6 @@
         },
         {
           "rank": 9,
-          "team": "BTB Oldenburg",
-          "games": 8,
-          "wins": 1,
-          "draws": 0,
-          "losses": 7,
-          "goals": "107:230",
-          "goalDifference": "-123",
-          "points": "2:14",
-          "own": false
-        },
-        {
-          "rank": 10,
           "team": "TuS Komet Arsten",
           "games": 9,
           "wins": 1,
@@ -123,6 +111,18 @@
           "losses": 8,
           "goals": "149:285",
           "goalDifference": "-136",
+          "points": "2:16",
+          "own": false
+        },
+        {
+          "rank": 10,
+          "team": "BTB Oldenburg",
+          "games": 9,
+          "wins": 1,
+          "draws": 0,
+          "losses": 8,
+          "goals": "117:264",
+          "goalDifference": "-147",
           "points": "2:16",
           "own": false
         }
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-06T01:58:29.227Z"
+  "updatedAt": "2026-12-06T12:52:34.975Z"
 }

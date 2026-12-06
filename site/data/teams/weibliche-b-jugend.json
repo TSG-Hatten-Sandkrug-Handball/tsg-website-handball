@@ -44,27 +44,27 @@
         },
         {
           "rank": 4,
-          "team": "HSG Varel II",
+          "team": "TSG Hatten-Sandkrug",
           "games": 8,
-          "wins": 4,
-          "draws": 1,
+          "wins": 5,
+          "draws": 0,
           "losses": 3,
-          "goals": "217:194",
-          "goalDifference": "+23",
-          "points": "9:7",
-          "own": false
+          "goals": "132:93",
+          "goalDifference": "+39",
+          "points": "10:6",
+          "own": true
         },
         {
           "rank": 5,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 7,
+          "team": "HSG Varel II",
+          "games": 9,
           "wins": 4,
-          "draws": 0,
-          "losses": 3,
-          "goals": "97:71",
-          "goalDifference": "+26",
-          "points": "8:6",
-          "own": true
+          "draws": 1,
+          "losses": 4,
+          "goals": "239:229",
+          "goalDifference": "+10",
+          "points": "9:9",
+          "own": false
         },
         {
           "rank": 6,
@@ -249,7 +249,7 @@
       "venue": "Varel, SH Manfred-Schmidt",
       "home": "HSG Varel II",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "22:35",
       "league": "Regionsoberliga weibliche Jugend B West",
       "isHome": false
     },
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T01:58:27.723Z"
+  "updatedAt": "2026-12-06T12:52:33.752Z"
 }

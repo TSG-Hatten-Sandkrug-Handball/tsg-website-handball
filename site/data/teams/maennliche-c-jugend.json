@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TuS Komet Arsten",
-          "games": 6,
-          "wins": 6,
+          "games": 7,
+          "wins": 7,
           "draws": 0,
           "losses": 0,
-          "goals": "207:133",
-          "goalDifference": "+74",
-          "points": "12:0",
+          "goals": "263:170",
+          "goalDifference": "+93",
+          "points": "14:0",
           "own": false
         },
         {
@@ -105,13 +105,13 @@
         {
           "rank": 9,
           "team": "ATSV Habenhausen II",
-          "games": 7,
+          "games": 8,
           "wins": 1,
           "draws": 0,
-          "losses": 6,
-          "goals": "193:252",
-          "goalDifference": "-59",
-          "points": "2:12",
+          "losses": 7,
+          "goals": "230:308",
+          "goalDifference": "-78",
+          "points": "2:14",
           "own": false
         },
         {
@@ -329,5 +329,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T01:58:23.176Z"
+  "updatedAt": "2026-12-06T12:52:29.790Z"
 }

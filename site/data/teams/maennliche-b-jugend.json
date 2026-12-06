@@ -214,7 +214,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "TvdH Oldenburg II",
-      "score": null,
+      "score": "0:0",
       "league": "Oberliga männliche Jugend B Staffel West",
       "isHome": true
     },
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-04T04:57:39.198Z"
+  "updatedAt": "2026-12-06T12:52:28.592Z"
 }

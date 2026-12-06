@@ -146,7 +146,7 @@
       "venue": "Edewecht, SH -Friedrichsfehn",
       "home": "SG SV F-fehn./TuS P-fehn",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "2:0",
       "league": "Regionsklasse weibliche Jugend E HR West",
       "isHome": false
     },
@@ -239,5 +239,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-29T12:56:20.091Z"
+  "updatedAt": "2026-12-06T12:52:38.817Z"
 }
