@@ -45,13 +45,13 @@
         {
           "rank": 4,
           "team": "TSG Hatten-Sandkrug",
-          "games": 8,
-          "wins": 5,
+          "games": 9,
+          "wins": 6,
           "draws": 0,
           "losses": 3,
-          "goals": "242:164",
-          "goalDifference": "+78",
-          "points": "10:6",
+          "goals": "290:187",
+          "goalDifference": "+103",
+          "points": "12:6",
           "own": true
         },
         {
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "HSG Delmenhorst",
-          "games": 8,
+          "games": 9,
           "wins": 2,
           "draws": 0,
-          "losses": 6,
-          "goals": "133:244",
-          "goalDifference": "-111",
-          "points": "4:12",
+          "losses": 7,
+          "goals": "156:292",
+          "goalDifference": "-136",
+          "points": "4:14",
           "own": false
         },
         {
@@ -225,7 +225,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "HSG Delmenhorst",
-      "score": null,
+      "score": "48:23",
       "league": "Regionsoberliga weibl. Jugend C Süd/West",
       "isHome": true
     },
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-05T12:55:25.545Z"
+  "updatedAt": "2026-12-06T01:58:29.227Z"
 }

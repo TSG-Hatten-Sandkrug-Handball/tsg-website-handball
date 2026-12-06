@@ -21,13 +21,13 @@
         {
           "rank": 2,
           "team": "HSG Unterweser",
-          "games": 7,
+          "games": 8,
           "wins": 6,
           "draws": 0,
-          "losses": 1,
-          "goals": "240:188",
-          "goalDifference": "+52",
-          "points": "12:2",
+          "losses": 2,
+          "goals": "268:218",
+          "goalDifference": "+50",
+          "points": "12:4",
           "own": false
         },
         {
@@ -56,6 +56,18 @@
         },
         {
           "rank": 5,
+          "team": "SV Rot-Weiß Damme",
+          "games": 7,
+          "wins": 4,
+          "draws": 0,
+          "losses": 3,
+          "goals": "249:224",
+          "goalDifference": "+25",
+          "points": "8:6",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "SFN Vechta",
           "games": 5,
           "wins": 3,
@@ -64,18 +76,6 @@
           "goals": "167:134",
           "goalDifference": "+33",
           "points": "6:4",
-          "own": false
-        },
-        {
-          "rank": 6,
-          "team": "SV Rot-Weiß Damme",
-          "games": 6,
-          "wins": 3,
-          "draws": 0,
-          "losses": 3,
-          "goals": "219:196",
-          "goalDifference": "+23",
-          "points": "6:6",
           "own": false
         },
         {
@@ -329,5 +329,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-04T04:57:40.213Z"
+  "updatedAt": "2026-12-06T01:58:23.176Z"
 }

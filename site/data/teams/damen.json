@@ -69,13 +69,13 @@
         {
           "rank": 6,
           "team": "TvdH Oldenburg II",
-          "games": 6,
-          "wins": 2,
+          "games": 7,
+          "wins": 3,
           "draws": 0,
           "losses": 4,
-          "goals": "130:147",
-          "goalDifference": "-17",
-          "points": "4:8",
+          "goals": "151:165",
+          "goalDifference": "-14",
+          "points": "6:8",
           "own": false
         },
         {
@@ -105,13 +105,13 @@
         {
           "rank": 9,
           "team": "TSG Hatten-Sandkrug",
-          "games": 5,
+          "games": 6,
           "wins": 0,
           "draws": 1,
-          "losses": 4,
-          "goals": "111:129",
-          "goalDifference": "-18",
-          "points": "1:9",
+          "losses": 5,
+          "goals": "129:150",
+          "goalDifference": "-21",
+          "points": "1:11",
           "own": true
         },
         {
@@ -192,7 +192,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "TvdH Oldenburg II",
-      "score": null,
+      "score": "18:21",
       "league": "Regionsliga Frauen West",
       "isHome": true
     },
@@ -307,5 +307,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-01T22:14:02.274Z"
+  "updatedAt": "2026-12-06T01:58:18.840Z"
 }

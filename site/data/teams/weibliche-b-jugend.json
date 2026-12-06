@@ -33,13 +33,13 @@
         {
           "rank": 3,
           "team": "VfL Oldenburg III",
-          "games": 8,
-          "wins": 5,
+          "games": 9,
+          "wins": 6,
           "draws": 0,
           "losses": 3,
-          "goals": "195:178",
-          "goalDifference": "+17",
-          "points": "10:6",
+          "goals": "220:196",
+          "goalDifference": "+24",
+          "points": "12:6",
           "own": false
         },
         {
@@ -69,13 +69,13 @@
         {
           "rank": 6,
           "team": "HSG Unterweser",
-          "games": 8,
+          "games": 9,
           "wins": 4,
           "draws": 0,
-          "losses": 4,
-          "goals": "154:151",
-          "goalDifference": "+3",
-          "points": "8:8",
+          "losses": 5,
+          "goals": "172:176",
+          "goalDifference": "-4",
+          "points": "8:10",
           "own": false
         },
         {
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-05T12:55:24.364Z"
+  "updatedAt": "2026-12-06T01:58:27.723Z"
 }
