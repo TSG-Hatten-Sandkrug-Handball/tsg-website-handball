@@ -81,13 +81,13 @@
         {
           "rank": 7,
           "team": "SG OHV Aurich - TuRa Marienhafe",
-          "games": 6,
-          "wins": 2,
+          "games": 7,
+          "wins": 3,
           "draws": 0,
           "losses": 4,
-          "goals": "181:213",
-          "goalDifference": "-32",
-          "points": "4:8",
+          "goals": "232:252",
+          "goalDifference": "-20",
+          "points": "6:8",
           "own": false
         },
         {
@@ -117,13 +117,13 @@
         {
           "rank": 10,
           "team": "SG Neuenhaus/Uelsen",
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
-          "goals": "165:296",
-          "goalDifference": "-131",
-          "points": "0:12",
+          "losses": 7,
+          "goals": "204:347",
+          "goalDifference": "-143",
+          "points": "0:14",
           "own": false
         }
       ]
@@ -329,5 +329,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T12:52:29.790Z"
+  "updatedAt": "2026-12-07T02:09:40.381Z"
 }

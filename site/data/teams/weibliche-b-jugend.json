@@ -68,6 +68,18 @@
         },
         {
           "rank": 6,
+          "team": "JSG Hasbruch",
+          "games": 9,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
+          "goals": "200:203",
+          "goalDifference": "-3",
+          "points": "9:9",
+          "own": false
+        },
+        {
+          "rank": 7,
           "team": "HSG Unterweser",
           "games": 9,
           "wins": 4,
@@ -79,27 +91,15 @@
           "own": false
         },
         {
-          "rank": 7,
-          "team": "JSG Hasbruch",
-          "games": 8,
-          "wins": 3,
-          "draws": 1,
-          "losses": 4,
-          "goals": "175:179",
-          "goalDifference": "-4",
-          "points": "7:9",
-          "own": false
-        },
-        {
           "rank": 8,
           "team": "Oldenburger TB",
-          "games": 8,
+          "games": 9,
           "wins": 3,
           "draws": 0,
-          "losses": 5,
-          "goals": "181:181",
-          "goalDifference": "0",
-          "points": "6:10",
+          "losses": 6,
+          "goals": "205:206",
+          "goalDifference": "-1",
+          "points": "6:12",
           "own": false
         },
         {
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T12:52:33.752Z"
+  "updatedAt": "2026-12-07T02:09:43.630Z"
 }

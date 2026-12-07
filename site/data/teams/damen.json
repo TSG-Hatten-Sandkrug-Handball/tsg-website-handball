@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "Wilhelmshavener HV II",
-          "games": 6,
-          "wins": 6,
+          "games": 7,
+          "wins": 7,
           "draws": 0,
           "losses": 0,
-          "goals": "124:79",
-          "goalDifference": "+45",
-          "points": "12:0",
+          "goals": "154:99",
+          "goalDifference": "+55",
+          "points": "14:0",
           "own": false
         },
         {
@@ -32,26 +32,26 @@
         },
         {
           "rank": 3,
-          "team": "SG Buntentor/Neustadt",
+          "team": "Oldenburger TB",
           "games": 6,
           "wins": 4,
-          "draws": 0,
-          "losses": 2,
-          "goals": "161:135",
-          "goalDifference": "+26",
-          "points": "8:4",
+          "draws": 1,
+          "losses": 1,
+          "goals": "154:147",
+          "goalDifference": "+7",
+          "points": "9:3",
           "own": false
         },
         {
           "rank": 4,
-          "team": "Oldenburger TB",
-          "games": 5,
-          "wins": 3,
-          "draws": 1,
-          "losses": 1,
-          "goals": "127:121",
-          "goalDifference": "+6",
-          "points": "7:3",
+          "team": "SG Buntentor/Neustadt",
+          "games": 7,
+          "wins": 4,
+          "draws": 0,
+          "losses": 3,
+          "goals": "187:162",
+          "goalDifference": "+25",
+          "points": "8:6",
           "own": false
         },
         {
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "Harpstedter TB",
-          "games": 6,
+          "games": 7,
           "wins": 1,
           "draws": 0,
-          "losses": 5,
-          "goals": "125:167",
-          "goalDifference": "-42",
-          "points": "2:10",
+          "losses": 6,
+          "goals": "145:197",
+          "goalDifference": "-52",
+          "points": "2:12",
           "own": false
         },
         {
@@ -307,5 +307,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T01:58:18.840Z"
+  "updatedAt": "2026-12-07T02:09:37.203Z"
 }
