@@ -21,13 +21,13 @@
         {
           "rank": 2,
           "team": "SV Eintracht Wiefelstede",
-          "games": 3,
+          "games": 4,
           "wins": 3,
           "draws": 0,
-          "losses": 0,
-          "goals": "128:73",
-          "goalDifference": "+55",
-          "points": "6:0",
+          "losses": 1,
+          "goals": "164:110",
+          "goalDifference": "+54",
+          "points": "6:2",
           "own": false
         },
         {
@@ -57,13 +57,13 @@
         {
           "rank": 5,
           "team": "Harpstedter TB",
-          "games": 3,
-          "wins": 1,
+          "games": 4,
+          "wins": 2,
           "draws": 0,
           "losses": 2,
-          "goals": "80:86",
-          "goalDifference": "-6",
-          "points": "2:4",
+          "goals": "117:122",
+          "goalDifference": "-5",
+          "points": "4:4",
           "own": false
         },
         {
@@ -371,5 +371,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-11-29T01:44:36.923Z"
+  "updatedAt": "2026-12-09T17:38:36.486Z"
 }
