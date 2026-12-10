@@ -21,13 +21,13 @@
         {
           "rank": 2,
           "team": "HC Bremen",
-          "games": 12,
-          "wins": 9,
+          "games": 13,
+          "wins": 10,
           "draws": 1,
           "losses": 2,
-          "goals": "433:360",
-          "goalDifference": "+73",
-          "points": "19:5",
+          "goals": "465:391",
+          "goalDifference": "+74",
+          "points": "21:5",
           "own": false
         },
         {
@@ -57,13 +57,13 @@
         {
           "rank": 5,
           "team": "TV Dinklage",
-          "games": 12,
+          "games": 13,
           "wins": 8,
           "draws": 0,
-          "losses": 4,
-          "goals": "430:405",
-          "goalDifference": "+25",
-          "points": "16:8",
+          "losses": 5,
+          "goals": "461:437",
+          "goalDifference": "+24",
+          "points": "16:10",
           "own": false
         },
         {
@@ -480,5 +480,5 @@
     "VfL Fredenbeck II": "assets/img/crests/32448.png",
     "Wilhelmshavener HV II": "assets/img/crests/32625.png"
   },
-  "updatedAt": "2026-12-07T02:09:35.112Z"
+  "updatedAt": "2026-12-10T19:13:27.708Z"
 }

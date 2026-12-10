@@ -32,6 +32,18 @@
         },
         {
           "rank": 3,
+          "team": "TSG Hatten-Sandkrug",
+          "games": 9,
+          "wins": 6,
+          "draws": 0,
+          "losses": 3,
+          "goals": "163:117",
+          "goalDifference": "+46",
+          "points": "12:6",
+          "own": true
+        },
+        {
+          "rank": 4,
           "team": "VfL Oldenburg III",
           "games": 9,
           "wins": 6,
@@ -41,18 +53,6 @@
           "goalDifference": "+24",
           "points": "12:6",
           "own": false
-        },
-        {
-          "rank": 4,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 8,
-          "wins": 5,
-          "draws": 0,
-          "losses": 3,
-          "goals": "132:93",
-          "goalDifference": "+39",
-          "points": "10:6",
-          "own": true
         },
         {
           "rank": 5,
@@ -105,13 +105,13 @@
         {
           "rank": 9,
           "team": "TvdH Oldenburg",
-          "games": 8,
+          "games": 9,
           "wins": 2,
           "draws": 0,
-          "losses": 6,
-          "goals": "167:185",
-          "goalDifference": "-18",
-          "points": "4:12",
+          "losses": 7,
+          "goals": "191:216",
+          "goalDifference": "-25",
+          "points": "4:14",
           "own": false
         },
         {
@@ -260,7 +260,7 @@
       "venue": "Oldenburg, SZ-Eversten",
       "home": "TvdH Oldenburg",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "24:31",
       "league": "Regionsoberliga weibliche Jugend B West",
       "isHome": false
     },
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-07T02:09:43.630Z"
+  "updatedAt": "2026-12-10T19:13:36.630Z"
 }
