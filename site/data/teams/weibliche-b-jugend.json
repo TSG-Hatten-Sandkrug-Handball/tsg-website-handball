@@ -21,25 +21,25 @@
         {
           "rank": 2,
           "team": "SG Findorff",
-          "games": 8,
-          "wins": 6,
+          "games": 9,
+          "wins": 7,
           "draws": 0,
           "losses": 2,
-          "goals": "169:163",
-          "goalDifference": "+6",
-          "points": "12:4",
+          "goals": "197:178",
+          "goalDifference": "+19",
+          "points": "14:4",
           "own": false
         },
         {
           "rank": 3,
           "team": "TSG Hatten-Sandkrug",
-          "games": 9,
-          "wins": 6,
+          "games": 10,
+          "wins": 7,
           "draws": 0,
           "losses": 3,
-          "goals": "163:117",
-          "goalDifference": "+46",
-          "points": "12:6",
+          "goals": "201:134",
+          "goalDifference": "+67",
+          "points": "14:6",
           "own": true
         },
         {
@@ -69,25 +69,25 @@
         {
           "rank": 6,
           "team": "JSG Hasbruch",
-          "games": 9,
+          "games": 10,
           "wins": 4,
           "draws": 1,
-          "losses": 4,
-          "goals": "200:203",
-          "goalDifference": "-3",
-          "points": "9:9",
+          "losses": 5,
+          "goals": "219:224",
+          "goalDifference": "-5",
+          "points": "9:11",
           "own": false
         },
         {
           "rank": 7,
           "team": "HSG Unterweser",
-          "games": 9,
+          "games": 10,
           "wins": 4,
           "draws": 0,
-          "losses": 5,
-          "goals": "172:176",
-          "goalDifference": "-4",
-          "points": "8:10",
+          "losses": 6,
+          "goals": "189:214",
+          "goalDifference": "-25",
+          "points": "8:12",
           "own": false
         },
         {
@@ -105,25 +105,25 @@
         {
           "rank": 9,
           "team": "TvdH Oldenburg",
-          "games": 9,
-          "wins": 2,
+          "games": 10,
+          "wins": 3,
           "draws": 0,
           "losses": 7,
-          "goals": "191:216",
-          "goalDifference": "-25",
-          "points": "4:14",
+          "goals": "212:235",
+          "goalDifference": "-23",
+          "points": "6:14",
           "own": false
         },
         {
           "rank": 10,
           "team": "TuS Komet Arsten",
-          "games": 10,
+          "games": 11,
           "wins": 0,
           "draws": 0,
-          "losses": 10,
-          "goals": "181:294",
-          "goalDifference": "-113",
-          "points": "0:20",
+          "losses": 11,
+          "goals": "196:322",
+          "goalDifference": "-126",
+          "points": "0:22",
           "own": false
         },
         {
@@ -271,7 +271,7 @@
       "venue": "Nordenham, SPZ Mitte",
       "home": "HSG Unterweser",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "17:38",
       "league": "Regionsoberliga weibliche Jugend B West",
       "isHome": false
     },
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-10T19:13:36.630Z"
+  "updatedAt": "2026-12-12T19:17:23.580Z"
 }

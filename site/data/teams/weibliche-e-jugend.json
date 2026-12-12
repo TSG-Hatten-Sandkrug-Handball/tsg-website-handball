@@ -8,6 +8,18 @@
       "table": [
         {
           "rank": null,
+          "team": "SG SV F-fehn./TuS P-fehn II",
+          "games": null,
+          "wins": null,
+          "draws": null,
+          "losses": null,
+          "goals": null,
+          "goalDifference": null,
+          "points": null,
+          "own": false
+        },
+        {
+          "rank": null,
           "team": "HSG Neuenburg/Bockhorn",
           "games": null,
           "wins": null,
@@ -20,7 +32,19 @@
         },
         {
           "rank": null,
-          "team": "SG SV F-fehn./TuS P-fehn II",
+          "team": "VfL Edewecht",
+          "games": null,
+          "wins": null,
+          "draws": null,
+          "losses": null,
+          "goals": null,
+          "goalDifference": null,
+          "points": null,
+          "own": false
+        },
+        {
+          "rank": null,
+          "team": "SG SV F-fehn./TuS P-fehn",
           "games": null,
           "wins": null,
           "draws": null,
@@ -53,30 +77,6 @@
           "goalDifference": null,
           "points": null,
           "own": true
-        },
-        {
-          "rank": null,
-          "team": "VfL Edewecht",
-          "games": null,
-          "wins": null,
-          "draws": null,
-          "losses": null,
-          "goals": null,
-          "goalDifference": null,
-          "points": null,
-          "own": false
-        },
-        {
-          "rank": null,
-          "team": "SG SV F-fehn./TuS P-fehn",
-          "games": null,
-          "wins": null,
-          "draws": null,
-          "losses": null,
-          "goals": null,
-          "goalDifference": null,
-          "points": null,
-          "own": false
         },
         {
           "rank": null,
@@ -157,7 +157,7 @@
       "venue": "Edewecht, am Gymnasium",
       "home": "VfL Edewecht",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "2:0",
       "league": "Regionsklasse weibliche Jugend E HR West",
       "isHome": false
     },
@@ -239,5 +239,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T12:52:38.817Z"
+  "updatedAt": "2026-12-12T19:17:28.283Z"
 }

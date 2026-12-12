@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "JSG Wilhelmshaven II",
-          "games": 4,
-          "wins": 4,
+          "games": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
-          "goals": "146:93",
-          "goalDifference": "+53",
-          "points": "8:0",
+          "goals": "181:114",
+          "goalDifference": "+67",
+          "points": "10:0",
           "own": false
         },
         {
@@ -32,18 +32,6 @@
         },
         {
           "rank": 3,
-          "team": "TuS Augustfehn",
-          "games": 4,
-          "wins": 2,
-          "draws": 0,
-          "losses": 2,
-          "goals": "102:96",
-          "goalDifference": "+6",
-          "points": "4:4",
-          "own": false
-        },
-        {
-          "rank": 4,
           "team": "TSG Hatten-Sandkrug",
           "games": 4,
           "wins": 2,
@@ -55,7 +43,7 @@
           "own": true
         },
         {
-          "rank": 5,
+          "rank": 4,
           "team": "VfL Edewecht",
           "games": 4,
           "wins": 2,
@@ -64,6 +52,18 @@
           "goals": "125:141",
           "goalDifference": "-16",
           "points": "4:4",
+          "own": false
+        },
+        {
+          "rank": 5,
+          "team": "TuS Augustfehn",
+          "games": 5,
+          "wins": 2,
+          "draws": 0,
+          "losses": 3,
+          "goals": "123:131",
+          "goalDifference": "-8",
+          "points": "4:6",
           "own": false
         },
         {
@@ -394,5 +394,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-04T04:57:46.148Z"
+  "updatedAt": "2026-12-12T19:17:26.241Z"
 }

@@ -32,6 +32,18 @@
         },
         {
           "rank": 3,
+          "team": "Wilhelmshavener SSV",
+          "games": 8,
+          "wins": 5,
+          "draws": 1,
+          "losses": 2,
+          "goals": "246:228",
+          "goalDifference": "+18",
+          "points": "11:5",
+          "own": false
+        },
+        {
+          "rank": 4,
           "team": "HSG Varel III",
           "games": 8,
           "wins": 5,
@@ -43,31 +55,7 @@
           "own": false
         },
         {
-          "rank": 4,
-          "team": "Wilhelmshavener SSV",
-          "games": 7,
-          "wins": 4,
-          "draws": 1,
-          "losses": 2,
-          "goals": "218:204",
-          "goalDifference": "+14",
-          "points": "9:5",
-          "own": false
-        },
-        {
           "rank": 5,
-          "team": "TSG Hatten-Sandkrug II",
-          "games": 8,
-          "wins": 4,
-          "draws": 0,
-          "losses": 4,
-          "goals": "207:239",
-          "goalDifference": "-32",
-          "points": "8:8",
-          "own": true
-        },
-        {
-          "rank": 6,
           "team": "SG SV F-fehn./TuS P-fehn II",
           "games": 9,
           "wins": 4,
@@ -77,6 +65,18 @@
           "goalDifference": "+3",
           "points": "8:10",
           "own": false
+        },
+        {
+          "rank": 6,
+          "team": "TSG Hatten-Sandkrug II",
+          "games": 9,
+          "wins": 4,
+          "draws": 0,
+          "losses": 5,
+          "goals": "231:267",
+          "goalDifference": "-36",
+          "points": "8:10",
+          "own": true
         },
         {
           "rank": 7,
@@ -237,7 +237,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug II",
       "away": "Wilhelmshavener SSV",
-      "score": null,
+      "score": "24:28",
       "league": "Regionsoberliga Männer West",
       "isHome": true
     },
@@ -341,5 +341,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-06T01:58:17.410Z"
+  "updatedAt": "2026-12-12T19:17:15.425Z"
 }

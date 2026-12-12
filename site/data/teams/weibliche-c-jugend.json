@@ -21,17 +21,29 @@
         {
           "rank": 2,
           "team": "TV Neerstedt",
-          "games": 9,
-          "wins": 7,
+          "games": 10,
+          "wins": 8,
           "draws": 0,
           "losses": 2,
-          "goals": "234:167",
-          "goalDifference": "+67",
-          "points": "14:4",
+          "goals": "267:177",
+          "goalDifference": "+90",
+          "points": "16:4",
           "own": false
         },
         {
           "rank": 3,
+          "team": "HSG PHOENIX",
+          "games": 10,
+          "wins": 7,
+          "draws": 0,
+          "losses": 3,
+          "goals": "321:239",
+          "goalDifference": "+82",
+          "points": "14:6",
+          "own": false
+        },
+        {
+          "rank": 4,
           "team": "TSG Hatten-Sandkrug",
           "games": 9,
           "wins": 6,
@@ -43,31 +55,7 @@
           "own": true
         },
         {
-          "rank": 4,
-          "team": "HSG PHOENIX",
-          "games": 9,
-          "wins": 6,
-          "draws": 0,
-          "losses": 3,
-          "goals": "280:205",
-          "goalDifference": "+75",
-          "points": "12:6",
-          "own": false
-        },
-        {
           "rank": 5,
-          "team": "TSV Ganderkesee",
-          "games": 9,
-          "wins": 6,
-          "draws": 0,
-          "losses": 3,
-          "goals": "255:183",
-          "goalDifference": "+72",
-          "points": "12:6",
-          "own": false
-        },
-        {
-          "rank": 6,
           "team": "TS Woltmershausen",
           "games": 9,
           "wins": 6,
@@ -76,6 +64,18 @@
           "goals": "266:213",
           "goalDifference": "+53",
           "points": "12:6",
+          "own": false
+        },
+        {
+          "rank": 6,
+          "team": "TSV Ganderkesee",
+          "games": 10,
+          "wins": 6,
+          "draws": 0,
+          "losses": 4,
+          "goals": "289:224",
+          "goalDifference": "+65",
+          "points": "12:8",
           "own": false
         },
         {
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "HSG Delmenhorst",
-          "games": 9,
+          "games": 10,
           "wins": 2,
           "draws": 0,
-          "losses": 7,
-          "goals": "156:292",
-          "goalDifference": "-136",
-          "points": "4:14",
+          "losses": 8,
+          "goals": "166:325",
+          "goalDifference": "-159",
+          "points": "4:16",
           "own": false
         },
         {
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-06T12:52:34.975Z"
+  "updatedAt": "2026-12-12T19:17:24.847Z"
 }

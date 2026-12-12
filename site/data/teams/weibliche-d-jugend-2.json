@@ -261,17 +261,6 @@
       "isHome": false
     },
     {
-      "number": "28558",
-      "start": "2026-12-13T12:00:00+01:00",
-      "timeKnown": true,
-      "venue": "Sandkrug, SZ",
-      "home": "TSG Hatten-Sandkrug II",
-      "away": "HSG Varel",
-      "score": null,
-      "league": "Regionsklasse weiblich Jugend D HR West A",
-      "isHome": true
-    },
-    {
       "number": "28561",
       "start": "2026-12-19T17:00:00+01:00",
       "timeKnown": true,
@@ -371,5 +360,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-10T19:13:40.198Z"
+  "updatedAt": "2026-12-12T19:17:27.595Z"
 }

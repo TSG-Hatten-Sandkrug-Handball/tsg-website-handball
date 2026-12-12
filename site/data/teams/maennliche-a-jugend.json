@@ -32,6 +32,18 @@
         },
         {
           "rank": 3,
+          "team": "SG Achim/Baden",
+          "games": 7,
+          "wins": 5,
+          "draws": 0,
+          "losses": 2,
+          "goals": "228:199",
+          "goalDifference": "+29",
+          "points": "10:4",
+          "own": false
+        },
+        {
+          "rank": 4,
           "team": "HG Jever/Schortens",
           "games": 8,
           "wins": 5,
@@ -43,27 +55,15 @@
           "own": false
         },
         {
-          "rank": 4,
-          "team": "SG Achim/Baden",
-          "games": 6,
-          "wins": 4,
-          "draws": 0,
-          "losses": 2,
-          "goals": "190:170",
-          "goalDifference": "+20",
-          "points": "8:4",
-          "own": false
-        },
-        {
           "rank": 5,
           "team": "TuS Komet Arsten",
-          "games": 7,
+          "games": 8,
           "wins": 4,
           "draws": 0,
-          "losses": 3,
-          "goals": "214:198",
-          "goalDifference": "+16",
-          "points": "8:6",
+          "losses": 4,
+          "goals": "243:236",
+          "goalDifference": "+7",
+          "points": "8:8",
           "own": false
         },
         {
@@ -365,5 +365,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T01:58:20.367Z"
+  "updatedAt": "2026-12-12T19:17:17.853Z"
 }

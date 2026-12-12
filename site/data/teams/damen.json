@@ -57,13 +57,13 @@
         {
           "rank": 5,
           "team": "HSG Hude/Falkenburg II",
-          "games": 7,
-          "wins": 2,
+          "games": 8,
+          "wins": 3,
           "draws": 2,
           "losses": 3,
-          "goals": "153:158",
-          "goalDifference": "-5",
-          "points": "6:8",
+          "goals": "181:185",
+          "goalDifference": "-4",
+          "points": "8:8",
           "own": false
         },
         {
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "Harpstedter TB",
-          "games": 7,
+          "games": 8,
           "wins": 1,
           "draws": 0,
-          "losses": 6,
-          "goals": "145:197",
-          "goalDifference": "-52",
-          "points": "2:12",
+          "losses": 7,
+          "goals": "172:225",
+          "goalDifference": "-53",
+          "points": "2:14",
           "own": false
         },
         {
@@ -307,5 +307,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-07T02:09:37.203Z"
+  "updatedAt": "2026-12-12T19:17:16.529Z"
 }

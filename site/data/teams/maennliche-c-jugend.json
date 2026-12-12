@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TuS Komet Arsten",
-          "games": 7,
-          "wins": 7,
+          "games": 8,
+          "wins": 8,
           "draws": 0,
           "losses": 0,
-          "goals": "263:170",
-          "goalDifference": "+93",
-          "points": "14:0",
+          "goals": "298:202",
+          "goalDifference": "+96",
+          "points": "16:0",
           "own": false
         },
         {
@@ -45,13 +45,13 @@
         {
           "rank": 4,
           "team": "TSG Hatten-Sandkrug",
-          "games": 5,
+          "games": 6,
           "wins": 4,
           "draws": 0,
-          "losses": 1,
-          "goals": "159:134",
-          "goalDifference": "+25",
-          "points": "8:2",
+          "losses": 2,
+          "goals": "191:169",
+          "goalDifference": "+22",
+          "points": "8:4",
           "own": true
         },
         {
@@ -68,38 +68,38 @@
         },
         {
           "rank": 6,
-          "team": "SFN Vechta",
-          "games": 5,
-          "wins": 3,
+          "team": "SG OHV Aurich - TuRa Marienhafe",
+          "games": 8,
+          "wins": 4,
           "draws": 0,
-          "losses": 2,
-          "goals": "167:134",
-          "goalDifference": "+33",
-          "points": "6:4",
+          "losses": 4,
+          "goals": "258:277",
+          "goalDifference": "-19",
+          "points": "8:8",
           "own": false
         },
         {
           "rank": 7,
-          "team": "SG OHV Aurich - TuRa Marienhafe",
-          "games": 7,
+          "team": "SFN Vechta",
+          "games": 6,
           "wins": 3,
           "draws": 0,
-          "losses": 4,
-          "goals": "232:252",
-          "goalDifference": "-20",
-          "points": "6:8",
+          "losses": 3,
+          "goals": "192:160",
+          "goalDifference": "+32",
+          "points": "6:6",
           "own": false
         },
         {
           "rank": 8,
           "team": "TV Georgsmarienhütte",
-          "games": 7,
-          "wins": 1,
+          "games": 8,
+          "wins": 2,
           "draws": 0,
           "losses": 6,
-          "goals": "210:237",
-          "goalDifference": "-27",
-          "points": "2:12",
+          "goals": "262:267",
+          "goalDifference": "-5",
+          "points": "4:12",
           "own": false
         },
         {
@@ -117,13 +117,13 @@
         {
           "rank": 10,
           "team": "SG Neuenhaus/Uelsen",
-          "games": 7,
+          "games": 8,
           "wins": 0,
           "draws": 0,
-          "losses": 7,
-          "goals": "204:347",
-          "goalDifference": "-143",
-          "points": "0:14",
+          "losses": 8,
+          "goals": "234:399",
+          "goalDifference": "-165",
+          "points": "0:16",
           "own": false
         }
       ]
@@ -192,7 +192,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "TuS Komet Arsten",
-      "score": null,
+      "score": "32:35",
       "league": "Oberliga männliche Jugend C Staffel West",
       "isHome": true
     },
@@ -329,5 +329,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-07T02:09:40.381Z"
+  "updatedAt": "2026-12-12T19:17:19.908Z"
 }

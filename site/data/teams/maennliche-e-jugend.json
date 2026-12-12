@@ -8,18 +8,6 @@
       "table": [
         {
           "rank": null,
-          "team": "TSG Hatten-Sandkrug",
-          "games": null,
-          "wins": null,
-          "draws": null,
-          "losses": null,
-          "goals": null,
-          "goalDifference": null,
-          "points": null,
-          "own": true
-        },
-        {
-          "rank": null,
           "team": "ATSV Habenhausen II",
           "games": null,
           "wins": null,
@@ -29,6 +17,18 @@
           "goalDifference": null,
           "points": null,
           "own": false
+        },
+        {
+          "rank": null,
+          "team": "TSG Hatten-Sandkrug",
+          "games": null,
+          "wins": null,
+          "draws": null,
+          "losses": null,
+          "goals": null,
+          "goalDifference": null,
+          "points": null,
+          "own": true
         },
         {
           "rank": null,
@@ -68,18 +68,6 @@
         },
         {
           "rank": null,
-          "team": "SG Findorff II",
-          "games": null,
-          "wins": null,
-          "draws": null,
-          "losses": null,
-          "goals": null,
-          "goalDifference": null,
-          "points": null,
-          "own": false
-        },
-        {
-          "rank": null,
           "team": "HSG Delmenhorst",
           "games": null,
           "wins": null,
@@ -93,6 +81,18 @@
         {
           "rank": null,
           "team": "HC Bremen II",
+          "games": null,
+          "wins": null,
+          "draws": null,
+          "losses": null,
+          "goals": null,
+          "goalDifference": null,
+          "points": null,
+          "own": false
+        },
+        {
+          "rank": null,
+          "team": "SG Findorff II",
           "games": null,
           "wins": null,
           "draws": null,
@@ -371,5 +371,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-05T12:55:23.139Z"
+  "updatedAt": "2026-12-12T19:17:22.429Z"
 }
