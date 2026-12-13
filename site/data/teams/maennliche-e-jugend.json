@@ -8,18 +8,6 @@
       "table": [
         {
           "rank": null,
-          "team": "ATSV Habenhausen II",
-          "games": null,
-          "wins": null,
-          "draws": null,
-          "losses": null,
-          "goals": null,
-          "goalDifference": null,
-          "points": null,
-          "own": false
-        },
-        {
-          "rank": null,
           "team": "TSG Hatten-Sandkrug",
           "games": null,
           "wins": null,
@@ -29,6 +17,18 @@
           "goalDifference": null,
           "points": null,
           "own": true
+        },
+        {
+          "rank": null,
+          "team": "ATSV Habenhausen II",
+          "games": null,
+          "wins": null,
+          "draws": null,
+          "losses": null,
+          "goals": null,
+          "goalDifference": null,
+          "points": null,
+          "own": false
         },
         {
           "rank": null,
@@ -80,7 +80,7 @@
         },
         {
           "rank": null,
-          "team": "HC Bremen II",
+          "team": "SG Findorff II",
           "games": null,
           "wins": null,
           "draws": null,
@@ -92,7 +92,7 @@
         },
         {
           "rank": null,
-          "team": "SG Findorff II",
+          "team": "HC Bremen II",
           "games": null,
           "wins": null,
           "draws": null,
@@ -267,7 +267,7 @@
       "venue": "Sportbetonte Oberschule an der Ronzelenstr. Halle 1",
       "home": "HC Bremen II",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "0:2",
       "league": "Regionsklasse männl./gemischte Jugend E HR Mitte A",
       "isHome": false
     },
@@ -371,5 +371,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-12T19:17:22.429Z"
+  "updatedAt": "2026-12-13T18:50:36.611Z"
 }

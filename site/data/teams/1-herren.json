@@ -92,6 +92,18 @@
         },
         {
           "rank": 8,
+          "team": "VfL Fredenbeck II",
+          "games": 13,
+          "wins": 6,
+          "draws": 0,
+          "losses": 7,
+          "goals": "407:402",
+          "goalDifference": "+5",
+          "points": "12:14",
+          "own": false
+        },
+        {
+          "rank": 9,
           "team": "TSV Bremervörde",
           "games": 13,
           "wins": 6,
@@ -103,7 +115,7 @@
           "own": false
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "TV Oyten",
           "games": 13,
           "wins": 5,
@@ -112,18 +124,6 @@
           "goals": "404:401",
           "goalDifference": "+3",
           "points": "11:15",
-          "own": false
-        },
-        {
-          "rank": 10,
-          "team": "VfL Fredenbeck II",
-          "games": 12,
-          "wins": 5,
-          "draws": 0,
-          "losses": 7,
-          "goals": "374:374",
-          "goalDifference": "0",
-          "points": "10:14",
           "own": false
         },
         {
@@ -165,13 +165,13 @@
         {
           "rank": 14,
           "team": "Wilhelmshavener HV II",
-          "games": 12,
+          "games": 13,
           "wins": 1,
           "draws": 0,
-          "losses": 11,
-          "goals": "351:444",
-          "goalDifference": "-93",
-          "points": "2:22",
+          "losses": 12,
+          "goals": "379:477",
+          "goalDifference": "-98",
+          "points": "2:24",
           "own": false
         }
       ]
@@ -480,5 +480,5 @@
     "VfL Fredenbeck II": "assets/img/crests/32448.jpg",
     "Wilhelmshavener HV II": "assets/img/crests/32625.jpg"
   },
-  "updatedAt": "2026-12-13T08:56:44.268Z"
+  "updatedAt": "2026-12-13T18:50:26.140Z"
 }

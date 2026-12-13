@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TS Woltmershausen",
-          "games": 9,
-          "wins": 9,
+          "games": 10,
+          "wins": 10,
           "draws": 0,
           "losses": 0,
-          "goals": "206:146",
-          "goalDifference": "+60",
-          "points": "18:0",
+          "goals": "232:163",
+          "goalDifference": "+69",
+          "points": "20:0",
           "own": false
         },
         {
@@ -93,13 +93,13 @@
         {
           "rank": 8,
           "team": "Oldenburger TB",
-          "games": 9,
+          "games": 10,
           "wins": 3,
           "draws": 0,
-          "losses": 6,
-          "goals": "205:206",
-          "goalDifference": "-1",
-          "points": "6:12",
+          "losses": 7,
+          "goals": "222:232",
+          "goalDifference": "-10",
+          "points": "6:14",
           "own": false
         },
         {
@@ -364,5 +364,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-12T19:17:23.580Z"
+  "updatedAt": "2026-12-13T18:50:38.257Z"
 }

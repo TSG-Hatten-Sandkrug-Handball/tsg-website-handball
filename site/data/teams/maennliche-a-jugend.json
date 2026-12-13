@@ -21,13 +21,13 @@
         {
           "rank": 2,
           "team": "Elsflether TB",
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 0,
           "losses": 1,
-          "goals": "207:143",
-          "goalDifference": "+64",
-          "points": "10:2",
+          "goals": "242:171",
+          "goalDifference": "+71",
+          "points": "12:2",
           "own": false
         },
         {
@@ -56,6 +56,18 @@
         },
         {
           "rank": 5,
+          "team": "Hagener SV",
+          "games": 10,
+          "wins": 5,
+          "draws": 0,
+          "losses": 5,
+          "goals": "376:360",
+          "goalDifference": "+16",
+          "points": "10:10",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "TuS Komet Arsten",
           "games": 8,
           "wins": 4,
@@ -64,18 +76,6 @@
           "goals": "243:236",
           "goalDifference": "+7",
           "points": "8:8",
-          "own": false
-        },
-        {
-          "rank": 6,
-          "team": "Hagener SV",
-          "games": 9,
-          "wins": 4,
-          "draws": 0,
-          "losses": 5,
-          "goals": "341:330",
-          "goalDifference": "+11",
-          "points": "8:10",
           "own": false
         },
         {
@@ -93,25 +93,25 @@
         {
           "rank": 8,
           "team": "TSG Hatten-Sandkrug",
-          "games": 7,
+          "games": 8,
           "wins": 3,
           "draws": 0,
-          "losses": 4,
-          "goals": "258:278",
-          "goalDifference": "-20",
-          "points": "6:8",
+          "losses": 5,
+          "goals": "286:313",
+          "goalDifference": "-27",
+          "points": "6:10",
           "own": true
         },
         {
           "rank": 9,
           "team": "JSG Weser II",
-          "games": 8,
+          "games": 9,
           "wins": 2,
           "draws": 0,
-          "losses": 6,
-          "goals": "280:324",
-          "goalDifference": "-44",
-          "points": "4:12",
+          "losses": 7,
+          "goals": "310:359",
+          "goalDifference": "-49",
+          "points": "4:14",
           "own": false
         },
         {
@@ -250,7 +250,7 @@
       "venue": "Elsfleth, Stadthalle",
       "home": "Elsflether TB",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "35:28",
       "league": "Landesliga männliche Jugend A",
       "isHome": false
     },
@@ -365,5 +365,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-12T19:17:17.853Z"
+  "updatedAt": "2026-12-13T18:50:30.581Z"
 }

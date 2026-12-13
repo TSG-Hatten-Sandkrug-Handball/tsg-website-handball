@@ -21,41 +21,53 @@
         {
           "rank": 2,
           "team": "HSG Altes Amt Friesoythe",
-          "games": 4,
+          "games": 5,
           "wins": 3,
           "draws": 0,
-          "losses": 1,
-          "goals": "157:122",
-          "goalDifference": "+35",
-          "points": "6:2",
+          "losses": 2,
+          "goals": "194:162",
+          "goalDifference": "+32",
+          "points": "6:4",
           "own": false
         },
         {
           "rank": 3,
           "team": "TSG Hatten-Sandkrug",
-          "games": 4,
-          "wins": 2,
+          "games": 5,
+          "wins": 3,
           "draws": 0,
           "losses": 2,
-          "goals": "143:143",
-          "goalDifference": "0",
-          "points": "4:4",
+          "goals": "191:168",
+          "goalDifference": "+23",
+          "points": "6:4",
           "own": true
         },
         {
           "rank": 4,
           "team": "VfL Edewecht",
-          "games": 4,
-          "wins": 2,
+          "games": 5,
+          "wins": 3,
           "draws": 0,
           "losses": 2,
-          "goals": "125:141",
-          "goalDifference": "-16",
-          "points": "4:4",
+          "goals": "161:170",
+          "goalDifference": "-9",
+          "points": "6:4",
           "own": false
         },
         {
           "rank": 5,
+          "team": "TV Neerstedt",
+          "games": 4,
+          "wins": 2,
+          "draws": 0,
+          "losses": 2,
+          "goals": "124:130",
+          "goalDifference": "-6",
+          "points": "4:4",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "TuS Augustfehn",
           "games": 5,
           "wins": 2,
@@ -67,39 +79,27 @@
           "own": false
         },
         {
-          "rank": 6,
-          "team": "TvdH Oldenburg",
-          "games": 3,
-          "wins": 1,
-          "draws": 0,
-          "losses": 2,
-          "goals": "74:80",
-          "goalDifference": "-6",
-          "points": "2:4",
-          "own": false
-        },
-        {
           "rank": 7,
-          "team": "TV Neerstedt",
-          "games": 3,
+          "team": "TvdH Oldenburg",
+          "games": 4,
           "wins": 1,
           "draws": 0,
-          "losses": 2,
-          "goals": "84:93",
-          "goalDifference": "-9",
-          "points": "2:4",
+          "losses": 3,
+          "goals": "99:128",
+          "goalDifference": "-29",
+          "points": "2:6",
           "own": false
         },
         {
           "rank": 8,
           "team": "VfL Oldenburg II",
-          "games": 4,
+          "games": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
-          "goals": "97:160",
-          "goalDifference": "-63",
-          "points": "0:8",
+          "losses": 5,
+          "goals": "126:196",
+          "goalDifference": "-70",
+          "points": "0:10",
           "own": false
         }
       ]
@@ -290,7 +290,7 @@
       "venue": "Oldenburg, SZ-Eversten",
       "home": "TvdH Oldenburg",
       "away": "TSG Hatten-Sandkrug",
-      "score": "0:0",
+      "score": "25:48",
       "league": "Regionsliga weibl. Jugend D HR West",
       "isHome": false
     },
@@ -394,5 +394,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-13T08:56:59.530Z"
+  "updatedAt": "2026-12-13T18:50:41.509Z"
 }

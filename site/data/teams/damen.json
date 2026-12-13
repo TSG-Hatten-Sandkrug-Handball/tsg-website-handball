@@ -9,49 +9,49 @@
         {
           "rank": 1,
           "team": "Wilhelmshavener HV II",
-          "games": 7,
-          "wins": 7,
+          "games": 8,
+          "wins": 8,
           "draws": 0,
           "losses": 0,
-          "goals": "154:99",
-          "goalDifference": "+55",
-          "points": "14:0",
+          "goals": "176:115",
+          "goalDifference": "+61",
+          "points": "16:0",
           "own": false
         },
         {
           "rank": 2,
-          "team": "HSG Neuenburg/Bockhorn II",
-          "games": 6,
+          "team": "Oldenburger TB",
+          "games": 7,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 1,
-          "goals": "169:133",
-          "goalDifference": "+36",
-          "points": "10:2",
+          "goals": "182:168",
+          "goalDifference": "+14",
+          "points": "11:3",
           "own": false
         },
         {
           "rank": 3,
-          "team": "Oldenburger TB",
-          "games": 6,
-          "wins": 4,
-          "draws": 1,
-          "losses": 1,
-          "goals": "154:147",
-          "goalDifference": "+7",
-          "points": "9:3",
+          "team": "HSG Neuenburg/Bockhorn II",
+          "games": 7,
+          "wins": 5,
+          "draws": 0,
+          "losses": 2,
+          "goals": "190:161",
+          "goalDifference": "+29",
+          "points": "10:4",
           "own": false
         },
         {
           "rank": 4,
           "team": "SG Buntentor/Neustadt",
-          "games": 7,
-          "wins": 4,
+          "games": 8,
+          "wins": 5,
           "draws": 0,
           "losses": 3,
-          "goals": "187:162",
-          "goalDifference": "+25",
-          "points": "8:6",
+          "goals": "218:189",
+          "goalDifference": "+29",
+          "points": "10:6",
           "own": false
         },
         {
@@ -69,13 +69,13 @@
         {
           "rank": 6,
           "team": "TvdH Oldenburg II",
-          "games": 7,
+          "games": 8,
           "wins": 3,
           "draws": 0,
-          "losses": 4,
-          "goals": "151:165",
-          "goalDifference": "-14",
-          "points": "6:8",
+          "losses": 5,
+          "goals": "178:196",
+          "goalDifference": "-18",
+          "points": "6:10",
           "own": false
         },
         {
@@ -105,13 +105,13 @@
         {
           "rank": 9,
           "team": "TSG Hatten-Sandkrug",
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 1,
-          "losses": 5,
-          "goals": "129:150",
-          "goalDifference": "-21",
-          "points": "1:11",
+          "losses": 6,
+          "goals": "145:172",
+          "goalDifference": "-27",
+          "points": "1:13",
           "own": true
         },
         {
@@ -203,7 +203,7 @@
       "venue": "Wilhelmshaven Nordfrost Arena (OT Siebethsburg)",
       "home": "Wilhelmshavener HV II",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "22:16",
       "league": "Regionsliga Frauen West",
       "isHome": false
     },
@@ -307,5 +307,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-12T19:17:16.529Z"
+  "updatedAt": "2026-12-13T18:50:28.956Z"
 }

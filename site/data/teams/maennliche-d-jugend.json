@@ -8,6 +8,18 @@
       "table": [
         {
           "rank": 1,
+          "team": "VfL Rastede",
+          "games": 5,
+          "wins": 4,
+          "draws": 0,
+          "losses": 1,
+          "goals": "148:99",
+          "goalDifference": "+49",
+          "points": "8:2",
+          "own": false
+        },
+        {
+          "rank": 2,
           "team": "SG SV F-fehn./TuS P-fehn",
           "games": 5,
           "wins": 4,
@@ -19,74 +31,62 @@
           "own": false
         },
         {
-          "rank": 2,
-          "team": "VfL Rastede",
-          "games": 4,
-          "wins": 3,
-          "draws": 0,
-          "losses": 1,
-          "goals": "120:89",
-          "goalDifference": "+31",
-          "points": "6:2",
-          "own": false
-        },
-        {
           "rank": 3,
           "team": "TSV Ganderkesee",
-          "games": 2,
-          "wins": 2,
+          "games": 3,
+          "wins": 3,
           "draws": 0,
           "losses": 0,
-          "goals": "67:56",
-          "goalDifference": "+11",
-          "points": "4:0",
+          "goals": "99:74",
+          "goalDifference": "+25",
+          "points": "6:0",
           "own": false
         },
         {
           "rank": 4,
-          "team": "HSG Varel II",
-          "games": 4,
+          "team": "JSG Wilhelmshaven",
+          "games": 5,
           "wins": 2,
           "draws": 0,
-          "losses": 2,
-          "goals": "87:87",
-          "goalDifference": "0",
-          "points": "4:4",
+          "losses": 3,
+          "goals": "131:134",
+          "goalDifference": "-3",
+          "points": "4:6",
           "own": false
         },
         {
           "rank": 5,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 3,
-          "wins": 1,
+          "team": "HSG Varel II",
+          "games": 5,
+          "wins": 2,
           "draws": 0,
-          "losses": 2,
-          "goals": "85:92",
-          "goalDifference": "-7",
-          "points": "2:4",
-          "own": true
-        },
-        {
-          "rank": 6,
-          "team": "SV Eintracht Wiefelstede",
-          "games": 3,
-          "wins": 1,
-          "draws": 0,
-          "losses": 2,
-          "goals": "67:82",
-          "goalDifference": "-15",
-          "points": "2:4",
+          "losses": 3,
+          "goals": "105:119",
+          "goalDifference": "-14",
+          "points": "4:6",
           "own": false
         },
         {
-          "rank": 7,
-          "team": "JSG Wilhelmshaven",
+          "rank": 6,
+          "team": "TSG Hatten-Sandkrug",
           "games": 4,
           "wins": 1,
           "draws": 0,
           "losses": 3,
-          "goals": "100:109",
-          "goalDifference": "-9",
+          "goals": "110:123",
+          "goalDifference": "-13",
+          "points": "2:6",
+          "own": true
+        },
+        {
+          "rank": 7,
+          "team": "SV Eintracht Wiefelstede",
+          "games": 4,
+          "wins": 1,
+          "draws": 0,
+          "losses": 3,
+          "goals": "77:110",
+          "goalDifference": "-33",
           "points": "2:6",
           "own": false
         },
@@ -279,7 +279,7 @@
       "venue": "Wilhelmshaven, Sporthalle IGS (OT Siebethsburg)",
       "home": "JSG Wilhelmshaven",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "31:25",
       "league": "Regionsliga männl. Jugend D HR West",
       "isHome": false
     },
@@ -394,5 +394,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-06T12:52:31.290Z"
+  "updatedAt": "2026-12-13T18:50:34.948Z"
 }

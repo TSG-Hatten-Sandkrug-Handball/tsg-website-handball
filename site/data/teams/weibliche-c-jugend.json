@@ -9,13 +9,13 @@
         {
           "rank": 1,
           "team": "TvdH Oldenburg",
-          "games": 9,
+          "games": 10,
           "wins": 8,
           "draws": 0,
-          "losses": 1,
-          "goals": "292:191",
-          "goalDifference": "+101",
-          "points": "16:2",
+          "losses": 2,
+          "goals": "312:214",
+          "goalDifference": "+98",
+          "points": "16:4",
           "own": false
         },
         {
@@ -32,6 +32,18 @@
         },
         {
           "rank": 3,
+          "team": "TSG Hatten-Sandkrug",
+          "games": 10,
+          "wins": 7,
+          "draws": 0,
+          "losses": 3,
+          "goals": "313:207",
+          "goalDifference": "+106",
+          "points": "14:6",
+          "own": true
+        },
+        {
+          "rank": 4,
           "team": "HSG PHOENIX",
           "games": 10,
           "wins": 7,
@@ -43,27 +55,15 @@
           "own": false
         },
         {
-          "rank": 4,
-          "team": "TSG Hatten-Sandkrug",
-          "games": 9,
-          "wins": 6,
-          "draws": 0,
-          "losses": 3,
-          "goals": "290:187",
-          "goalDifference": "+103",
-          "points": "12:6",
-          "own": true
-        },
-        {
           "rank": 5,
           "team": "TS Woltmershausen",
-          "games": 9,
-          "wins": 6,
+          "games": 10,
+          "wins": 7,
           "draws": 0,
           "losses": 3,
-          "goals": "266:213",
-          "goalDifference": "+53",
-          "points": "12:6",
+          "goals": "298:237",
+          "goalDifference": "+61",
+          "points": "14:6",
           "own": false
         },
         {
@@ -104,18 +104,6 @@
         },
         {
           "rank": 9,
-          "team": "TuS Komet Arsten",
-          "games": 9,
-          "wins": 1,
-          "draws": 0,
-          "losses": 8,
-          "goals": "149:285",
-          "goalDifference": "-136",
-          "points": "2:16",
-          "own": false
-        },
-        {
-          "rank": 10,
           "team": "BTB Oldenburg",
           "games": 9,
           "wins": 1,
@@ -124,6 +112,18 @@
           "goals": "117:264",
           "goalDifference": "-147",
           "points": "2:16",
+          "own": false
+        },
+        {
+          "rank": 10,
+          "team": "TuS Komet Arsten",
+          "games": 10,
+          "wins": 1,
+          "draws": 0,
+          "losses": 9,
+          "goals": "173:317",
+          "goalDifference": "-144",
+          "points": "2:18",
           "own": false
         }
       ]
@@ -236,7 +236,7 @@
       "venue": "Sandkrug, SZ",
       "home": "TSG Hatten-Sandkrug",
       "away": "TvdH Oldenburg",
-      "score": null,
+      "score": "23:20",
       "league": "Regionsoberliga weibl. Jugend C Süd/West",
       "isHome": true
     },
@@ -329,5 +329,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-12T19:17:24.847Z"
+  "updatedAt": "2026-12-13T18:50:39.800Z"
 }
