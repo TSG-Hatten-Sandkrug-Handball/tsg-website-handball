@@ -56,6 +56,18 @@
         },
         {
           "rank": 5,
+          "team": "HG Jever/Schortens II",
+          "games": 8,
+          "wins": 4,
+          "draws": 0,
+          "losses": 4,
+          "goals": "240:239",
+          "goalDifference": "+1",
+          "points": "8:8",
+          "own": false
+        },
+        {
+          "rank": 6,
           "team": "SG SV F-fehn./TuS P-fehn II",
           "games": 9,
           "wins": 4,
@@ -67,7 +79,7 @@
           "own": false
         },
         {
-          "rank": 6,
+          "rank": 7,
           "team": "TSG Hatten-Sandkrug II",
           "games": 9,
           "wins": 4,
@@ -79,27 +91,15 @@
           "own": true
         },
         {
-          "rank": 7,
-          "team": "HG Jever/Schortens II",
-          "games": 7,
-          "wins": 3,
-          "draws": 0,
-          "losses": 4,
-          "goals": "212:219",
-          "goalDifference": "-7",
-          "points": "6:8",
-          "own": false
-        },
-        {
           "rank": 8,
           "team": "VfL Oldenburg",
-          "games": 8,
+          "games": 9,
           "wins": 2,
           "draws": 1,
-          "losses": 5,
-          "goals": "211:234",
-          "goalDifference": "-23",
-          "points": "5:11",
+          "losses": 6,
+          "goals": "231:262",
+          "goalDifference": "-31",
+          "points": "5:13",
           "own": false
         },
         {
@@ -341,5 +341,5 @@
       "isHome": false
     }
   ],
-  "updatedAt": "2026-12-12T19:17:15.425Z"
+  "updatedAt": "2026-12-13T08:56:45.509Z"
 }

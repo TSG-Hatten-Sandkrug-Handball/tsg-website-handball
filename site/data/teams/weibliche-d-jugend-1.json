@@ -290,7 +290,7 @@
       "venue": "Oldenburg, SZ-Eversten",
       "home": "TvdH Oldenburg",
       "away": "TSG Hatten-Sandkrug",
-      "score": null,
+      "score": "0:0",
       "league": "Regionsliga weibl. Jugend D HR West",
       "isHome": false
     },
@@ -394,5 +394,5 @@
       "isHome": true
     }
   ],
-  "updatedAt": "2026-12-12T19:17:26.241Z"
+  "updatedAt": "2026-12-13T08:56:59.530Z"
 }
